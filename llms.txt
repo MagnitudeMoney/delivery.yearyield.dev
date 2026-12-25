@@ -2,7 +2,7 @@
 
 What will my deliveries bring in this year?
 
-For DoorDash, Uber Eats, Instacart and the rest. It takes off fuel, upkeep, wear and cash-out fees, and shows what an hour and a mile really pay.
+For DoorDash, Uber Eats, Instacart and the rest. It counts the time you wait as well as the time you drive, takes off fuel, upkeep, wear and cash-out fees, and shows what an hour and a mile really pay.
 
 - Not open yet. A person can ask for it at https://delivery.yearyield.dev/ and get an email when it opens.
 - Every industry: https://yearyield.dev/llms.txt
