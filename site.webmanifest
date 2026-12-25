@@ -1,7 +1,7 @@
 {
  "name": "Delivery",
  "short_name": "Delivery",
- "description": "What will my deliveries bring in this year? A calculator for delivery, from YearYield. Coming soon: ask for it, and we'll tell you when it opens.",
+ "description": "What will my driving bring in this year? A calculator for delivery, from YearYield. Coming soon: ask for it, and we'll tell you when it opens.",
  "start_url": "/",
  "display": "browser",
  "background_color": "#f4f3ea",
